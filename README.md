@@ -1,41 +1,24 @@
-# Deep Learning Networks
+# Deep Learning Network
 
-> Implementation of various deep learning architectures and experiments using PyTorch/TensorFlow.
+Implementations of neural network fundamentals and applied deep learning experiments.
 
-## Overview
-This repository contains implementations of popular deep neural networks, from basic feedforward networks to advanced architectures like CNNs, RNNs, LSTMs, and Transformers.
+**Author:** [Nabila Tajrin](https://github.com/nabila-tajrin)
 
-## Key Projects
-- Convolutional Neural Networks (CNNs) for image classification
-- Recurrent Neural Networks (RNNs/LSTMs) for sequence modeling
-- Transfer learning with pre-trained models
-- Custom model architectures and training pipelines
+## Structure
 
-## Tech Stack
-- Python
-- PyTorch / TensorFlow / Keras
-- NumPy, Matplotlib, Pandas
+| Path | Description |
+|------|-------------|
+| `01-logistic-regression-neural-network-mindset/` | Logistic regression from a neural-network perspective (cat vs non-cat) |
+| `02-planar-data-classification/` | One-hidden-layer NN for planar data classification |
+| `handwritten_vs_printed_words_classification.ipynb` | Handwritten vs printed text classification |
+| `construction safety gear detection.png` | Related CV experiment asset |
 
-## Installation
-```bash
-git clone https://github.com/nabilatajrin/deep-learning-network.git
-cd deep-learning-network
-pip install -r requirements.txt
-```
+Merged from `deep-learning-projects` into this repo.
 
-## Usage
-Explore individual notebooks or scripts in the respective folders.
+## Tech stack
 
-## Learnings
-- Understanding backpropagation and optimization
-- Handling overfitting with regularization techniques
-- Scaling models with GPUs and distributed training
+Python · NumPy · Matplotlib · Jupyter · (course utilities for NN from scratch)
 
-## Future Improvements
-- Experiment with large-scale models
-- Add model deployment (ONNX, TorchServe)
+## License
 
----
-
-**License**  
-MIT © [Nabila Tajrin](https://github.com/nabilatajrin)
+MIT © Nabila Tajrin
