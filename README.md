@@ -12,13 +12,14 @@ Neural-network fundamentals and applied deep-learning labs (PGD AI&ML, MIT WPU).
 | `02-planar-data-classification/` | Course | One-hidden-layer NN on planar data |
 | `03-handwritten-vs-printed-text-recognition/` | **Lab 1** | Handwritten vs printed text (HOG + SVM) |
 | `04-construction-safety-yolo/` | **Lab 2** | Construction PPE detection with YOLOv8 |
+| `05-art-generator-gan/` | **Lab 3** | DCGAN art / portrait generator |
 
-Also at repo root (legacy assets, not duplicated in the lab folders):
+Also at repo root (legacy assets):
 - `handwritten_vs_printed_words_classification.ipynb`
 - `construction safety gear detection.png`
 
-Full YOLO training notebook (large Colab export) lives in the dedicated repo  
-→ [construction-safety-gears-detection-yolo](https://github.com/nabila-tajrin/construction-safety-gears-detection-yolo) — not copied here to avoid repetition.
+Full YOLO Colab notebook (large) is in  
+→ [construction-safety-gears-detection-yolo](https://github.com/nabila-tajrin/construction-safety-gears-detection-yolo)
 
 ## License
 
