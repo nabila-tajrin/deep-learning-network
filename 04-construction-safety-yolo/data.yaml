@@ -1,0 +1,19 @@
+# Template — set path to your local/Drive dataset root
+path: ./dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 11
+names:
+  0: Gloves
+  1: Hardhat
+  2: Mask
+  3: NO-Gloves
+  4: NO-Hardhat
+  5: NO-Mask
+  6: NO-Safety Vest
+  7: Person
+  8: Safety Boot
+  9: Safety Vest
+  10: NO-Safety Boot
