@@ -1,6 +1,6 @@
 # Deep Learning Network
 
-Neural-network fundamentals and applied deep-learning labs (PGD AI&ML, MIT WPU).
+Neural-network fundamentals and applied deep-learning / LLM labs (PGD AI&ML, MIT WPU).
 
 **Author:** [Nabila Tajrin](https://github.com/nabila-tajrin)
 
@@ -13,6 +13,7 @@ Neural-network fundamentals and applied deep-learning labs (PGD AI&ML, MIT WPU).
 | `03-handwritten-vs-printed-text-recognition/` | **Lab 1** | Handwritten vs printed text (HOG + SVM) |
 | `04-construction-safety-yolo/` | **Lab 2** | Construction PPE detection with YOLOv8 |
 | `05-art-generator-gan/` | **Lab 3** | DCGAN art / portrait generator |
+| `06-skill-india-learning-pathways/` | **Lab 4** | Skill India chatbot (graph + RAG + GPT-2) |
 
 Also at repo root (legacy assets):
 - `handwritten_vs_printed_words_classification.ipynb`

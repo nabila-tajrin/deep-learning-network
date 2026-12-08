@@ -1,0 +1,5 @@
+transformers>=4.36
+torch>=2.0
+numpy>=1.24
+# optional Neo4j
+neo4j>=5.14

@@ -1,0 +1,68 @@
+{
+  "skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Deep Learning",
+    "Statistics",
+    "Data Analysis",
+    "TensorFlow",
+    "PyTorch",
+    "NLP",
+    "Cloud Basics"
+  ],
+  "jobs": [
+    {
+      "name": "Data Scientist",
+      "requires": ["Python", "SQL", "Machine Learning", "Statistics", "Data Analysis"]
+    },
+    {
+      "name": "Machine Learning Engineer",
+      "requires": ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch"]
+    },
+    {
+      "name": "Data Analyst",
+      "requires": ["Python", "SQL", "Data Analysis", "Statistics"]
+    },
+    {
+      "name": "AI Researcher",
+      "requires": ["Python", "Deep Learning", "Machine Learning", "NLP", "PyTorch"]
+    },
+    {
+      "name": "NLP Engineer",
+      "requires": ["Python", "NLP", "Deep Learning", "Machine Learning", "PyTorch"]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Coursera Machine Learning (Andrew Ng)",
+      "provider": "Coursera",
+      "offers": ["Machine Learning", "Statistics"]
+    },
+    {
+      "name": "Deep Learning Specialization",
+      "provider": "Coursera / deeplearning.ai",
+      "offers": ["Deep Learning", "TensorFlow", "Python"]
+    },
+    {
+      "name": "IBM Data Analyst Professional Certificate",
+      "provider": "Coursera / IBM",
+      "offers": ["Data Analysis", "SQL", "Python"]
+    },
+    {
+      "name": "PyTorch for Deep Learning",
+      "provider": "Udacity / free tutorials",
+      "offers": ["PyTorch", "Deep Learning"]
+    },
+    {
+      "name": "Hugging Face NLP Course",
+      "provider": "Hugging Face",
+      "offers": ["NLP", "Python", "Deep Learning"]
+    },
+    {
+      "name": "Google Cloud Data Analytics",
+      "provider": "Google Cloud Skills Boost",
+      "offers": ["Cloud Basics", "SQL", "Data Analysis"]
+    }
+  ]
+}
