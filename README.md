@@ -15,19 +15,20 @@ Official lab list: **[LAB_INDEX.md](LAB_INDEX.md)**
 | 3 | Art generator using GAN | [`05-art-generator-gan/`](05-art-generator-gan/) |
 | 4 | Generative AI & LLM: Skill India — Personalized Learning Pathways | [`06-skill-india-learning-pathways/`](06-skill-india-learning-pathways/) |
 
-## Additional course notebooks
+## Additional experiments
 
 | Folder | Topic |
 |--------|--------|
 | [`01-logistic-regression-neural-network-mindset/`](01-logistic-regression-neural-network-mindset/) | Logistic regression as a neural network |
 | [`02-planar-data-classification/`](02-planar-data-classification/) | Planar data classification with one hidden layer |
+| [`07-cats-vs-dogs-cnn/`](07-cats-vs-dogs-cnn/) | CNN cats vs dogs classification |
 
 ## Notes
 
 - Lab 2’s full large Colab notebook is kept in  
   [construction-safety-gears-detection-yolo](https://github.com/nabila-tajrin/construction-safety-gears-detection-yolo)  
   (not duplicated here).
-- After cloning, run `git pull` so folders `03`–`06` are present locally.
+- After cloning, run `git pull` so new folders appear locally.
 
 ## License
 
