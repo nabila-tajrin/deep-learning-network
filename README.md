@@ -22,6 +22,7 @@ Official lab list: **[LAB_INDEX.md](LAB_INDEX.md)**
 | [`01-logistic-regression-neural-network-mindset/`](01-logistic-regression-neural-network-mindset/) | Logistic regression as a neural network |
 | [`02-planar-data-classification/`](02-planar-data-classification/) | Planar data classification with one hidden layer |
 | [`07-cats-vs-dogs-cnn/`](07-cats-vs-dogs-cnn/) | CNN cats vs dogs classification |
+| [`08-skin-lesion-cnn/`](08-skin-lesion-cnn/) | CNN skin lesion benign vs malignant (DLNLCA2) |
 
 ## Notes
 
