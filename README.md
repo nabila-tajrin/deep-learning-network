@@ -23,6 +23,7 @@ Official lab list: **[LAB_INDEX.md](LAB_INDEX.md)**
 | [`02-planar-data-classification/`](02-planar-data-classification/) | Planar data classification with one hidden layer |
 | [`07-cats-vs-dogs-cnn/`](07-cats-vs-dogs-cnn/) | CNN cats vs dogs classification |
 | [`08-skin-lesion-cnn/`](08-skin-lesion-cnn/) | CNN skin lesion benign vs malignant (DLNLCA2) |
+| [`09-forward-pass-backpropagation/`](09-forward-pass-backpropagation/) | Manual forward pass + backprop (NumPy) |
 
 ## Notes
 
