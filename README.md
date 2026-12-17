@@ -24,6 +24,7 @@ Official lab list: **[LAB_INDEX.md](LAB_INDEX.md)**
 | [`07-cats-vs-dogs-cnn/`](07-cats-vs-dogs-cnn/) | CNN cats vs dogs classification |
 | [`08-skin-lesion-cnn/`](08-skin-lesion-cnn/) | CNN skin lesion benign vs malignant (DLNLCA2) |
 | [`09-forward-pass-backpropagation/`](09-forward-pass-backpropagation/) | Manual forward pass + backprop (NumPy) |
+| [`10-logic-gates-perceptron/`](10-logic-gates-perceptron/) | AND/OR/NOT/NAND/NOR with threshold activation |
 
 ## Notes
 
